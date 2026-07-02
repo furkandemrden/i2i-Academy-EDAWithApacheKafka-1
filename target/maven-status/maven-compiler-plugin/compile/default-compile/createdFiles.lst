@@ -1,0 +1,5 @@
+com/i2iacademy/kafka/consumer/OrderConsumerApp.class
+com/i2iacademy/kafka/serde/OrderSerializer.class
+com/i2iacademy/kafka/model/Order.class
+com/i2iacademy/kafka/producer/OrderProducerApp.class
+com/i2iacademy/kafka/serde/OrderDeserializer.class
